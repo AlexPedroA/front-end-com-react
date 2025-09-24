@@ -1,0 +1,8 @@
+/* index.css */
+.bg-color {
+    background: var(--cor-cuaternaria);/* ou qualquer cor desejada */
+    height: 100vh; /* Faz a altura ocupar toda a tela */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

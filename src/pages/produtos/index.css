@@ -1,0 +1,7 @@
+.bg-custom {
+    background: var(--cor-cuaternaria);  /* Exemplo de cor de fundo (cor azul claro) */
+    min-height: 100vh;  /* Garantir que o fundo cubra toda a tela */
+  }
+.btn.btn-outline-primary{
+    margin-right: 6px;
+}
